@@ -1,0 +1,145 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #000, #1a1a1a);
+    color: #fff;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #ff0000, #990000);
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+/* SECTIONS (CARDS) */
+section {
+    background: #111;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 0 15px rgba(255,0,0,0.2);
+    transition: 0.3s;
+}
+
+section:hover {
+    transform: scale(1.01);
+}
+
+/* TÍTULOS */
+h2 {
+    color: #ff4d4d;
+    margin-bottom: 15px;
+    border-left: 5px solid red;
+    padding-left: 10px;
+}
+
+h3 {
+    margin-top: 15px;
+    color: #ccc;
+}
+
+/* FORMULÁRIOS */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+label {
+    width: 100%;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+select, input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #222;
+    color: white;
+    flex: 1;
+}
+
+/* BOTÃO */
+button {
+    background: linear-gradient(90deg, red, darkred);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #ff1a1a, #660000);
+    transform: scale(1.03);
+}
+
+/* CLASSIFICAÇÃO */
+ul {
+    list-style: none;
+}
+
+ul li {
+    background: #1a1a1a;
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 8px;
+    border-left: 5px solid red;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+/* EFEITO TOP 3 */
+ul li:nth-child(1) {
+    border-left: 5px solid gold;
+    color: gold;
+}
+
+ul li:nth-child(2) {
+    border-left: 5px solid silver;
+    color: silver;
+}
+
+ul li:nth-child(3) {
+    border-left: 5px solid #cd7f32;
+    color: #cd7f32;
+}
+
+/* TABELA DE JOGOS */
+section ul li {
+    font-weight: normal;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+    form {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
